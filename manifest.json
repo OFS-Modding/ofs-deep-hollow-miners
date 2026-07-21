@@ -2,17 +2,18 @@
   "schemaVersion": 1,
   "id": "ofs.deep-hollow-miners",
   "name": "Deep Hollow Miners",
-  "version": "0.1.0",
-  "description": "Adds physical NPC miners who walk into Deep Hollow and mine its ore nodes.",
+  "version": "0.2.0",
+  "description": "Adds PC-managed onsite operations with owned vehicles and hired physical miners for Deep Hollow.",
   "author": "OFS-Modding contributors",
   "assembly": "OFS.DeepHollow.Miners.dll",
   "entryPoint": "OFS.DeepHollow.Miners.DeepHollowMinersMod",
-  "sdkVersion": "0.2.4",
+  "sdkVersion": "0.3.0",
   "dependencies": [
-    { "id": "ofs.deep-hollow", "version": ">=0.1.0, <1.0.0", "optional": false }
+    { "id": "ofs.deep-hollow", "version": ">=0.1.3, <1.0.0", "optional": false }
   ],
   "capabilities": [
     "content.mining.write",
+    "gameplay.ui",
     "npcs.local",
     "network.server",
     "world.local"
