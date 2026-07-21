@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ofs.deep-hollow-miners",
+  "name": "Deep Hollow Miners",
+  "version": "0.1.0",
+  "description": "Adds physical NPC miners who walk into Deep Hollow and mine its ore nodes.",
+  "author": "OFS-Modding contributors",
+  "assembly": "OFS.DeepHollow.Miners.dll",
+  "entryPoint": "OFS.DeepHollow.Miners.DeepHollowMinersMod",
+  "sdkVersion": "0.2.4",
+  "dependencies": [
+    { "id": "ofs.deep-hollow", "version": ">=0.1.0, <1.0.0", "optional": false }
+  ],
+  "capabilities": [
+    "content.mining.write",
+    "npcs.local",
+    "network.server",
+    "world.local"
+  ],
+  "multiplayer": "incompatible"
+}
